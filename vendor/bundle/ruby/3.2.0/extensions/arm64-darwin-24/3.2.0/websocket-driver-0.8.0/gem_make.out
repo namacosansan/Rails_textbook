@@ -1,0 +1,19 @@
+current directory: /Users/nemotoaki/Desktop/my_web_apps/books_app/vendor/bundle/ruby/3.2.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+/Users/nemotoaki/.rbenv/versions/3.2.2/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/nemotoaki/Desktop/my_web_apps/books_app/vendor/bundle/ruby/3.2.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20250922-23725-8vgcrp sitelibdir\=./.gem.20250922-23725-8vgcrp clean
+
+current directory: /Users/nemotoaki/Desktop/my_web_apps/books_app/vendor/bundle/ruby/3.2.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20250922-23725-8vgcrp sitelibdir\=./.gem.20250922-23725-8vgcrp
+compiling websocket_mask.c
+linking shared-object websocket_mask.bundle
+ld: warning: ignoring duplicate libraries: '-lruby.3.2'
+
+current directory: /Users/nemotoaki/Desktop/my_web_apps/books_app/vendor/bundle/ruby/3.2.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20250922-23725-8vgcrp sitelibdir\=./.gem.20250922-23725-8vgcrp install
+/usr/bin/install -c -m 0755 websocket_mask.bundle ./.gem.20250922-23725-8vgcrp
+
+current directory: /Users/nemotoaki/Desktop/my_web_apps/books_app/vendor/bundle/ruby/3.2.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20250922-23725-8vgcrp sitelibdir\=./.gem.20250922-23725-8vgcrp clean
